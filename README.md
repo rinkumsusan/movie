@@ -222,8 +222,5 @@ Contributions are welcome!
 
 GitHub: [https://github.com/rinkumsusan](https://github.com/rinkumsusan)
 
-## 📄 License
-
-This project is available for educational and learning purposes. Add a license file if you intend to distribute it under a specific open-source license.
 
 ⭐ If you find this project useful, consider giving the repository a star!
